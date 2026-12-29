@@ -27,9 +27,9 @@
 
 ## Projetos em destaque
 
-- **[Portal APAE](https://www.apaecruzeirodosul.org.br/):** 
-- **[Página de Loja de Varejo](https://www.acruzeirensematriz.com.br/):**
-- **[Cardápio Digital](https://frutosdegoias.vercel.app/):**
+- **[Portal APAE](https://www.apaecruzeirodosul.org.br/)** 
+- **[Página de Loja de Varejo](https://www.acruzeirensematriz.com.br/)**
+- **[Cardápio Digital](https://frutosdegoias.vercel.app/)**
 
 ## Atividade
 
