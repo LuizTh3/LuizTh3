@@ -25,13 +25,11 @@
 **Front-end:** TypeScript, React  
 **Dados:** SQL, Redis
 
-<!--
 ## Projetos em destaque
 
 - **[Portal APAE](https://www.apaecruzeirodosul.org.br/):** 
 - **[Página de Loja de Varejo](https://www.acruzeirensematriz.com.br/):**
 - **[Cardápio Digital](https://frutosdegoias.vercel.app/):**
--->
 
 ## Atividade
 
