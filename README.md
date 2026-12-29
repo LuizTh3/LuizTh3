@@ -1,43 +1,45 @@
-<a href="https://git.io/typing-svg">
-  <img  src="https://readme-typing-svg.demolab.com?font=Doto&weight=500&size=22&pause=1000&color=112BFF&width=524&lines=Welcome+to+my+profile!" alt="Typing SVG">
-</a>
+<img src="./src/Luiz%20Gustavo%20Bezerra.gif" alt="Luiz Gustavo Bezerra, desenvolvedor de software" width="100%">
 
+<h3 align="center">Desenvolvedor Full Stack | Python · Django · TypeScript · Go</h3>
 
-<img align="center" alt="" src="./src/Luiz Gustavo Bezerra.gif">
+<p align="center">
+  Projeto, desenvolvo e mantenho sistemas web, da arquitetura à produção.<br>
+  Hoje atuo em sistemas de gestão escolar da rede pública do Acre, com APIs, relatórios e integração entre sistemas.
+</p> 
 
-#
+<p align="center">
+  <a href="https://www.linkedin.com/in/luiz-gustavo-68a01a149/"><img src="https://img.shields.io/badge/LinkedIn-112BFF?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:luizgustavo.dev01@gmail.com"><img src="https://img.shields.io/badge/E--mail-112BFF?style=for-the-badge" alt="E-mail"></a>
+  <a href="https://www.instagram.com/luiz_th3/"><img src="https://img.shields.io/badge/Instagram-112BFF?style=for-the-badge" alt="Instagram"></a>
+</p>
 
-<p align="center">Desenvolvedor de software, bacharel em Sistemas de informação pelo Centro Universitário Estácio Unimeta. Atualmente trabalho com Python e estudo React.
-A inovação nasce da curiosidade: estou sempre aprendendo, evoluindo e transformando desafios em soluções tecnológicas.
+## Como trabalho
 
-#
+- **Arquitetura antes do código:** defino domínio, responsabilidades e integrações antes de implementar.
+- **I.A. como acelerador:** uso no planejamento, na implementação e na revisão. As decisões técnicas e a responsabilidade pelo código continuam minhas.
+- **Visão de produção:** também dou suporte ao que desenvolvo, então penso em manutenção desde o início.
 
-<div style="text-align: center;" align="center">
-<img align="center" alt="" height="190px" src="./src/study.gif">
+## Tecnologias
 
-<h3 align="center">Connect with me!</h3>
+**Back-end:** Python, Django, Django REST Framework, Go  
+**Front-end:** TypeScript, React  
+**Dados:** SQL, Redis
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:luizgustavo.dev01@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/luiz-gustavo-68a01a149/)
-[![Instagram](https://img.shields.io/badge/-Instagram-000?style=for-the-badge&logo=instagram&logoColor=FF00F6&color:FFF)](https://www.instagram.com/luiz_th3/)
-</div>
+<!--
+## Projetos em destaque
 
-#
+- **[Portal APAE](https://www.apaecruzeirodosul.org.br/):** 
+- **[Página de Loja de Varejo](https://www.acruzeirensematriz.com.br/):**
+- **[Cardápio Digital](https://frutosdegoias.vercel.app/):**
+-->
 
-<div style="text-align: center;" align="center">
-  <h3>* GitHub Stats *</h3>
-  <br>
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=LuizTh3&hide_title=true&show_icons=true&include_all_commits=false&count_private=true&line_height=25&hide=issues&bg_color=000&title_color=FF00F6&text_color=FFF&border_radius=3&border_color=36123c&icon_color=FF00F6&theme=jolly" alt="GitHub stats">
+## Atividade
 
-  <a href="https://github.com/LuizTh3/github-readme-stats">
-    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=LuizTh3&line_height=10&card_width=290&layout=compact&hide_title=false&count_private=true&langs_count=4&show_icons=true&title_color=FF00F6&hide=html,scss,less&bg_color=000&text_color=8B8B8B&border_radius=3&border_color=561760&count_private=true" alt="Most Used Languages">
-  </a>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuizTh3/LuizTh3/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/LuizTh3/LuizTh3/output/github-contribution-grid-snake.svg" alt="Gráfico de contribuições no GitHub">
+  </picture>
+</p>
 
-#
-
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuizTh3/LuizTh3/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LuizTh3/LuizTh3/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LuizTh3/LuizTh3/output/github-contribution-grid-snake.svg">
-</picture>
+<sub>Bacharel em Sistemas de Informação, Centro Universitário Estácio Unimeta</sub>
